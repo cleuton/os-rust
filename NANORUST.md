@@ -1,5 +1,7 @@
 [ENGLISH VERSION](NANORUST.en.md)
 
+![](nanorust-logo.jpeg)
+
 # `nanorust`: o compilador do os-rust
 
 O `nanorust` é um compilador de um **subconjunto estrito de Rust** que roda dentro do próprio os-rust.

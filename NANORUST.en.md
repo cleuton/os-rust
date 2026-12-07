@@ -1,5 +1,7 @@
 [VERSÃO EM PORTUGUÊS](NANORUST.md)
 
+![](nanorust-logo.jpeg)
+
 # `nanorust`: the os-rust compiler
 
 `nanorust` is a compiler for a **strict subset of Rust** that runs inside os-rust itself. It reads a source file, checks the types and
